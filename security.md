@@ -151,7 +151,7 @@ and a missing Visual C++ runtime.
 
 ---
 
-*Helldivers 2 · Updated 2026-12-06 · Shared under the MIT License*
+*Helldivers 2 · Updated 2026-12-07 · Shared under the MIT License*
 
 
-Updated 2026-12-06.
+Updated 2026-12-07.
